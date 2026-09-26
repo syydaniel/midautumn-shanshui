@@ -1,0 +1,87 @@
+{
+ "dit": "acestep-v15-xl-sft",
+ "lm": "",
+ "out": "outA",
+ "jobs": [
+  {
+   "lyrics": "[Instrumental]",
+   "instrumental": true,
+   "bpm": 66,
+   "timesignature": "4",
+   "duration": 34.0,
+   "thinking": false,
+   "inference_steps": 24,
+   "guidance_scale": 7.0,
+   "shift": 3.0,
+   "caption": "Traditional Chinese instrumental music for a Mid-Autumn moonlit night: solo guqin with gentle harmonics, a breathy xiao bamboo flute playing a slow pentatonic melody, soft guzheng glissandos, a quiet string pad swelling in the middle, serene, nostalgic, elegant, spacious hall reverb, slow free tempo, no drums, no percussion, real acoustic instruments",
+   "keyscale": "D major",
+   "_config": {
+    "batch_size": 2,
+    "seeds": [
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "lyrics": "[Instrumental]",
+   "instrumental": true,
+   "bpm": 66,
+   "timesignature": "4",
+   "duration": 34.0,
+   "thinking": false,
+   "inference_steps": 24,
+   "guidance_scale": 7.0,
+   "shift": 3.0,
+   "caption": "Traditional Chinese instrumental music for a Mid-Autumn moonlit night: solo guqin with gentle harmonics, a breathy xiao bamboo flute playing a slow pentatonic melody, soft guzheng glissandos, a quiet string pad swelling in the middle, serene, nostalgic, elegant, spacious hall reverb, slow free tempo, no drums, no percussion, real acoustic instruments",
+   "keyscale": "D major",
+   "_config": {
+    "batch_size": 2,
+    "seeds": [
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "lyrics": "[Instrumental]",
+   "instrumental": true,
+   "bpm": 66,
+   "timesignature": "4",
+   "duration": 34.0,
+   "thinking": false,
+   "inference_steps": 24,
+   "guidance_scale": 7.0,
+   "shift": 3.0,
+   "caption": "Minimalist Chinese ambient film score, ink-wash landscape mood: sparse guzheng plucks, a dizi flute melody drifting over warm sustained strings, faint wind, pentatonic, poetic and tranquil, gradual swell then fading to silence, cinematic, no drums, no percussion, acoustic instruments",
+   "keyscale": "A minor",
+   "_config": {
+    "batch_size": 2,
+    "seeds": [
+     21,
+     22
+    ]
+   }
+  },
+  {
+   "lyrics": "[Instrumental]",
+   "instrumental": true,
+   "bpm": 66,
+   "timesignature": "4",
+   "duration": 34.0,
+   "thinking": false,
+   "inference_steps": 24,
+   "guidance_scale": 7.0,
+   "shift": 3.0,
+   "caption": "Minimalist Chinese ambient film score, ink-wash landscape mood: sparse guzheng plucks, a dizi flute melody drifting over warm sustained strings, faint wind, pentatonic, poetic and tranquil, gradual swell then fading to silence, cinematic, no drums, no percussion, acoustic instruments",
+   "keyscale": "A minor",
+   "_config": {
+    "batch_size": 2,
+    "seeds": [
+     23,
+     24
+    ]
+   }
+  }
+ ]
+}

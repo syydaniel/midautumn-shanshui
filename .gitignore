@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+frames/
+renders/
+music/outA/
+music/*.log
+music/ln.json
+music/spec.png
+scene_v*.glsl
