@@ -34,6 +34,8 @@ def make(ss):
 
 if __name__ == "__main__":
     mode = sys.argv[1]
+    for d in ("frames", "renders"):
+        (ROOT / d).mkdir(exist_ok=True)
     if mode == "still":
         frame = make(2)
         for s in sys.argv[2:]:

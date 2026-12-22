@@ -1,83 +1,55 @@
-# Mid-Autumn · Ink Landscape
+# 中秋水墨山水
 
-**English** | [中文](README.zh-CN.md)
+<!-- series:head 由 syydaniel/skills 生成，请到那边改 -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/banner/midautumn-shanshui-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/banner/midautumn-shanshui-light.svg" width="100%" alt="中秋水墨山水：三十秒的水墨山水，一张图片都没用"></picture>
+<!-- /series:head -->
 
-A 30-second vertical (9:16) Mid-Autumn Festival animation in the style of Chinese ink-wash landscape painting (水墨山水). It has no text and no image assets. Every frame is computed by one GLSL fragment shader. The soundtrack was generated locally with [ACE-Step 1.5](https://github.com/ACE-Step/ACE-Step-1.5), and the picture is timed to it.
+[English](README.en.md)
 
-<p align="center"><img src="docs/poster.jpg" width="360" alt="Full moon over misty ink mountains, geese crossing the moon, a lantern boat on the lake"></p>
+三十秒的竖屏动画，一轮月亮从山后面升起来。没有用任何图片素材，画面全是一个着色器（跑在显卡上的绘图程序）实时算的。
 
-**Watch:** [midautumn-shanshui-9x16.mp4](../../releases/latest) (1080×1920, 60 fps, 30 s, with sound)
+[![从白纸到云雾升起，六个画面](docs/keyframes.jpg)](../../releases/latest)
 
-![Six key frames from blank paper to the closing mist](docs/keyframes.jpg)
+[下载成片](../../releases/latest)，1080×1920，每秒 60 帧，带配乐。
 
-| 2.4 s | 4.8 s | 11.0 s | 15.6 s | 18.6 s | 26.5 s |
-|---|---|---|---|---|---|
-| First ink on blank paper | Mountains bloom in | Dusk wash, moon rising | Full moon | Geese cross the moon | Mist rises, fade out |
+## 画的是什么
 
-## The scene
+开头是一张空白的宣纸，古筝拨一下，纸上落一笔墨，一共五下。等乐队进来，远山才慢慢晕开。
 
-- **Paper and ink.** A rice-paper (宣纸) texture is fixed to the frame. Ink is glazed on multiplicatively, so overlapping washes darken the way real ink does. Each shape appears through a noise-threshold "wet bloom" with pigment pooling at the spreading edge.
-- **Near bank.** Composed after Ni Zan (倪瓒): a low slope with a small moon-viewing pavilion and two sparse trees, looking across open water ("one river, two banks", 一河两岸).
-- **Mountains.** The middle and far ranges are painted peak by peak. Ink is heaviest under the ridge and dissolves into mist at the foot, and each peak's mist hides what is behind it. The shaded flanks carry hemp-fibre texture strokes (披麻皴) and the crowns carry moss dots (点苔).
-- **Sky and moon.** The night sky is washed around the moon and leaves the moon as unpainted paper (烘云托月, "paint the clouds to hold up the moon"). The moon rises from behind the far range and throws a broken column of light across the water.
-- **Life in the scene.** A boat with a lantern drifts across the lake, a skein of geese crosses the moon, and an osmanthus (桂花) branch opens its flowers and lets them fall.
-- **Camera.** It starts close on the water, tilts up with parallax between the layers, then pushes slowly toward the moon.
+构图学的是倪瓒的「一河两岸」：近处一道矮坡，上面一座亭子、两棵疏疏的树，隔着很宽的水面看远山。山脊下的墨最浓，到山脚就化进雾里。月亮没有画，那块地方留的是纸本来的颜色，四周用淡墨围出来，国画里叫「烘云托月」。
 
-## Picture timed to the music
+后面还有一条点着灯的小船，一行雁从月亮前面飞过去，还有一枝桂花，开了又落。
 
-| Time | Music | Picture |
-|---|---|---|
-| 1.75 / 2.21 / 2.65 / 3.09 / 3.55 s | Five guzheng plucks | Each pluck drops one stroke of ink: the pavilion mound, the bank tip, the pavilion, the left slope, the front slope |
-| 4.51 / 5.01 s | Full ensemble enters | The middle range, then the far range bloom in |
-| 10.67 s | Onset | The boat lantern lights |
-| 15.47 s | Swell after a breath | The moon clears the peaks and its glow opens |
-| ~18 s | Onsets at 17.99 and 18.57 s | The geese reach the moon |
-| 28 to 30 s | Decay | Mist rises and the frame fades out |
+## 跟着音乐走
 
-The ink bursts, measured from the rendered video, land within 0.1 s of the plucks they follow (1.73 vs 1.75, 2.13 vs 2.21, 3.58 vs 3.55, 4.47 vs 4.51 s).
+配乐是 ACE-Step 1.5 在我自己电脑上做的，出了八段，挑了一段开头音很少、中间有个停顿的，画面再照着它对：
 
-## Soundtrack
+| 时间 | 音乐 | 画面 |
+| --- | --- | --- |
+| 1.75 到 3.55 秒 | 古筝拨五下 | 每一下落一笔 |
+| 4.5 秒 | 乐队进来 | 山晕开 |
+| 10.7 秒 | 一个重音 | 船上的灯亮了 |
+| 15.5 秒 | 停了一下再展开 | 月亮升过山头 |
+| 18 秒 | 又两声 | 雁飞到月亮前面 |
+| 28 秒 | 慢慢收 | 起雾，淡出 |
 
-Generated with ACE-Step 1.5 on an Apple M3 Max: XL-sft DiT, text2music, instrumental, 24 steps, CFG 7, 66 BPM, 34 s. The job file [`music/jobsA.json`](music/jobsA.json) produced eight takes from two prompts. The chosen take (A minor, seed 24) was picked from spectrograms and onset analysis, because its shape fits the picture: sparse plucks, a breath at 14.5 s, a swell at 15.47 s and a natural decay by 30 s. It is mastered to −15 LUFS and −1.5 dBTP by [`music/master.py`](music/master.py).
+做完我量了一遍，墨落下去的时间和拨弦差不到 0.1 秒。
 
-Prompt of the chosen take:
+## 自己渲染
 
-> Minimalist Chinese ambient film score, ink-wash landscape mood: sparse guzheng plucks, a dizi flute melody drifting over warm sustained strings, faint wind, pentatonic, poetic and tranquil, gradual swell then fading to silence, cinematic, no drums, no percussion, acoustic instruments
-
-## Build it yourself
-
-Requirements: Python 3.10+, ffmpeg, and a GPU with OpenGL 3.3. Tested on macOS with an Apple M3 Max.
+要 Python 3.10 以上、ffmpeg，还有支持 OpenGL 3.3 的显卡。我在 M3 Max 上跑的，整片大概九分钟。
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python render.py still 2.4 11 18.6   # stills -> frames/
-.venv/bin/python render.py video 60 2          # 1800 frames, 2x supersampled -> renders/midautumn_silent.mp4 (about 9 min on an M3 Max)
-.venv/bin/python render.py mux                 # adds music/score_final.wav -> renders/midautumn_9x16.mp4
+.venv/bin/python render.py still 2.4 11 18.6   # 先出几张静帧看看，在 frames/
+.venv/bin/python render.py video 60 2          # 整片，每秒 60 帧，按两倍大小算再缩回来，边缘更细
+.venv/bin/python render.py mux                 # 把配乐合进去，出来的在 renders/
 ```
 
-Regenerating the music is optional. It needs a local ACE-Step 1.5 install with the XL-sft checkpoint:
+想改画面就改 [`scene.glsl`](scene.glsl)。时间都在 `main()` 里，镜头怎么走在 `setupCamera()`，墨色在那些 `glaze(...)` 里。
 
-```bash
-ACESTEP_DIR=~/ACE-Step-1.5 ~/ACE-Step-1.5/.venv/bin/python music/ace_run.py music/jobsA.json
-python3 music/master.py music/outA/<take>.wav
-```
+配乐已经放在 `music/score_final.wav`。想换一段自己的，先装好 ACE-Step 1.5，用 `music/ace_run.py` 生成，再用 `music/master.py` 修一下头尾，然后照着新曲子的重音把 `main()` 里的时间改一遍。ACE-Step 换台机器，出来的不一定一样。
 
-ACE-Step output is not guaranteed to be identical across machines, so the mastered soundtrack ships in the repo. If you use a different take, re-time the `S(a, b, t)` calls in `main()` of `scene.glsl` to its onsets.
+## 许可
 
-## Files
-
-| Path | Purpose |
-|---|---|
-| `scene.glsl` | The whole film: one fragment shader, driven by `iTime` in seconds |
-| `render.py` | Offline renderer (moderngl): stills, the 60 fps video, and the final mux |
-| `music/jobsA.json` | ACE-Step jobs: two prompts, eight seeds |
-| `music/ace_run.py` | Runs the ACE-Step jobs |
-| `music/master.py` | Trim, fade and two-pass loudness normalisation |
-| `music/score_final.wav` | The mastered soundtrack (48 kHz, 24 bit) |
-| `docs/` | Images used in this README |
-
-To change the look, edit `scene.glsl`: the timeline and the layer order live in `main()`, the camera path in `setupCamera()`, and the ink colours in the `glaze(...)` calls. Check a few stills before rendering the full video.
-
-## License
-
-Code is released under the [MIT License](LICENSE). The soundtrack was generated with ACE-Step 1.5 (MIT). Made by vibe coding with [Claude Code](https://claude.com/claude-code).
+代码是 [MIT](LICENSE)，是跟 [Claude Code](https://claude.com/claude-code) 一起写的。
